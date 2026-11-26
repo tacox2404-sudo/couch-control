@@ -1,8 +1,10 @@
-.DS_Store
-node_modules/
+# Secrets / local config (this project needs none, kept as a safety net)
 .env
 .env.*
-*.log
-dist/
+!.env.example
+
+# OS / editor
+.DS_Store
 .vscode/
 .idea/
+node_modules/
