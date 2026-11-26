@@ -3,6 +3,10 @@
 > **Try it now, no install:** <https://tacox2404-sudo.github.io/couch-control/>
 > No account, no API key, no backend.
 
+> **What this project demonstrates:** consuming a public **REST API** (TVmaze) from a browser app: search, schedule, random pick and statistics, with caching, rate-limit handling and safe rendering of API text.
+>
+> Part of a 3-project submission: [Chrome extension](https://github.com/tacox2404-sudo/momentum-chrome-extension) · [Book Scraper (scraping + Supabase)](https://github.com/tacox2404-sudo/Book-Scraper) · **TVmaze app (this repo)**
+
 ![Couch Control Explorer showing tonight's TV schedule](docs/screenshots/explorer.png)
 
 | | |
